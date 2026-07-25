@@ -1,6 +1,6 @@
 # CineMatch — Movie Recommender
 
-**Live demo:** https://cinematch-movie-recommender-lime.vercel.app
+**Live demo:** https://cinematch.monishpatalay.dev
 
 Pick a movie you like, and CineMatch suggests five others that are similar in plot, genre, cast, and crew. There are no user accounts, ratings, or watch history involved — it's a **content-based** recommender, meaning it only ever looks at what a movie *is* (its own metadata), never at what other people watched or liked.
 
