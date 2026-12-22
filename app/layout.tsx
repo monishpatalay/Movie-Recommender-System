@@ -24,10 +24,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className="dark">
-      <body className={`${fraunces.variable} ${inter.variable} antialiased`}>
-        {children}
-      </body>
+    <html lang="en" className={`dark ${fraunces.variable} ${inter.variable}`}>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }
