@@ -55,7 +55,7 @@ export default function MovieRecommender({ movies }: { movies: MovieSummary[] })
   function chooseMovie(movie: MovieSummary) {
     setQuery(movie.title);
     setOpen(false);
-    runRecommendation(movie);
+    if (status !== "loading") setStatus("idle");
   }
 
   function handleSubmit() {
@@ -66,6 +66,7 @@ export default function MovieRecommender({ movies }: { movies: MovieSummary[] })
     );
     if (exactMatch) {
       chooseMovie(exactMatch);
+      runRecommendation(exactMatch);
     } else {
       setStatus("unmatched");
     }
